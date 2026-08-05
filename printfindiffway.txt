@@ -1,0 +1,30 @@
+/*WAP in C to print ascii , octal , hex of given string.
+ i/p : char s[10]=”program” ;
+ o/p : p --> 112 160 70
+*/
+
+#include <stdio.h>
+int main()
+{
+	char s[20];
+	printf("enter the string \n");
+	scanf("%s",s);
+int i;
+for(i=0;s[i];i++)
+printf("%c is deci=%d hexa=%x  oct=%o\n",s[i],s[i],s[i],s[i]);
+	return 0;
+}
+
+
+/*
+enter the string 
+program
+p is deci=112 hexa=70  oct=160
+r is deci=114 hexa=72  oct=162
+o is deci=111 hexa=6f  oct=157
+g is deci=103 hexa=67  oct=147
+r is deci=114 hexa=72  oct=162
+a is deci=97 hexa=61  oct=141
+m is deci=109 hexa=6d  oct=155
+
+*/

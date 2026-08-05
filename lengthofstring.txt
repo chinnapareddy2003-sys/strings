@@ -1,0 +1,19 @@
+/*WAP in C to find lenght of string using pointer.
+ i/p: basic_program , char s[20],*p;
+ o/p: lenght=13
+*/
+
+#include <stdio.h>
+int main()
+{
+    char s[20];
+    printf("enter the string \n");
+    scanf("%s",s);
+int i;
+    for(i=0;s[i]!='\0' ;i++);
+    printf("%d",i);
+    return 0;
+}
+
+
+// o/p: lenght=13
